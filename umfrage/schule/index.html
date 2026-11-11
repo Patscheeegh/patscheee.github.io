@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de-CH" data-kanal="schule">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Umfrage</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 28rem;
+    margin: 0 auto;
+    padding: 4rem 1.25rem;
+    font: 18px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    text-align: center;
+  }
+  h1 { font-size: 1.5rem; margin-bottom: .5rem; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+
+<div id="weiter" hidden>
+  <h1>Einen Moment …</h1>
+  <p>Du wirst zur Umfrage weitergeleitet. Falls nichts passiert:
+     <a id="link" href="#">hier tippen</a>.</p>
+</div>
+
+<div id="bald" hidden>
+  <h1>Die Umfrage ist gleich bereit</h1>
+  <p>Schau bitte in ein paar Stunden nochmals vorbei. Danke, dass du mitmachst!</p>
+</div>
+
+<noscript>
+  <h1>Umfrage</h1>
+  <p>Bitte aktiviere JavaScript, damit du zur Umfrage weitergeleitet wirst.</p>
+</noscript>
+
+<script src="../links.js"></script>
+<script src="../weiter.js"></script>
+</body>
+</html>
